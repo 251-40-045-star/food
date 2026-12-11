@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nayon Bistro — WordPress Food Website Preview</title>
+  <link rel="stylesheet" href="nayon-bistro/assets/css/bistro.css" />
+  <style>
+    .wp-banner { background: #1f1712; color: #fde68a; text-align: center; padding: 0.45rem 1rem; font-size: 0.82rem; }
+  </style>
+</head>
+<body>
+  <div class="wp-banner">WordPress Project 3 Preview • Theme: <code>nayon-bistro</code> + Plugin: <code>nayon-bistro-menu-gallery</code></div>
+  <header class="bistro-header">
+    <div class="bistro-wrap nav-row">
+      <a class="brand" href="#"><span class="brand-badge">🍽️</span><span>Nayon Bistro</span></a>
+      <button class="bistro-burger" id="bistroBurger" aria-label="Toggle Menu">☰</button>
+      <nav class="bistro-nav" id="bistroNav">
+        <a href="#categories">Categories</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reserve" class="btn-nav">Reserve Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bistro-hero">
+      <div class="bistro-wrap hero-split">
+        <div>
+          <span class="pill">Open Daily: 11:00 AM — 11:00 PM</span>
+          <h1>Saffron &amp; Ember — Artisan Kitchen</h1>
+          <p>Handcrafted Bangladeshi fusion plates, wood-fired platters, and curated desserts served with warm hospitality.</p>
+          <div class="hero-btns">
+            <a href="#menu" class="btn-primary">Explore Food Menu</a>
+            <a href="#gallery" class="btn-outline">View Gallery</a>
+          </div>
+        </div>
+        <div class="hero-plate">
+          <div class="plate-card">
+            <span class="plate-tag">Chef's Signature</span>
+            <h3>Smoked Kacchi &amp; Saffron Platter</h3>
+            <p>Slow-cooked aromatic basmati, saffron glaze, charred kebabs &amp; mint raita.</p>
+            <strong>৳ 680</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="bistro-sec">
+      <div class="bistro-wrap">
+        <h2>Food Categories</h2>
+        <div class="cat-grid">
+          <div class="cat-card"><span>🥗</span><h3>Starters</h3><p>Crispy bites, soups &amp; mezze bowls</p></div>
+          <div class="cat-card"><span>🍛</span><h3>Main Course</h3><p>Signature biryanis, grills &amp; curries</p></div>
+          <div class="cat-card"><span>🍰</span><h3>Desserts</h3><p>Saffron cheesecake &amp; traditional sweets</p></div>
+          <div class="cat-card"><span>🍹</span><h3>Beverages</h3><p>Mint lassi, cold brew &amp; mocktails</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="bistro-sec alt-band">
+      <div class="bistro-wrap">
+        <h2>Interactive Food Menu</h2>
+        <div class="menu-filters">
+          <button class="menu-tab active" data-cat="all">All Dishes</button>
+          <button class="menu-tab" data-cat="starters">Starters</button>
+          <button class="menu-tab" data-cat="mains">Main Course</button>
+          <button class="menu-tab" data-cat="desserts">Desserts</button>
+          <button class="menu-tab" data-cat="drinks">Beverages</button>
+        </div>
+        <div class="menu-grid">
+          <article class="dish-card" data-cat="starters"><div><div class="dish-top"><span class="dish-cat">starters</span><span class="dish-price">৳ 260</span></div><h3>Smoked Chicken Dumplings</h3><p>Steamed herb dumplings with chili-garlic oil.</p></div></article>
+          <article class="dish-card" data-cat="starters"><div><div class="dish-top"><span class="dish-cat">starters</span><span class="dish-price">৳ 290</span></div><h3>Crispy Lotus Stem</h3><p>Honey-sesame glazed crunchy lotus chips.</p></div></article>
+          <article class="dish-card" data-cat="mains"><div><div class="dish-top"><span class="dish-cat">mains</span><span class="dish-price">৳ 680</span></div><h3>Old Dhaka Kacchi Platter</h3><p>Aged basmati rice, tender mutton, saffron &amp; borhani.</p></div></article>
+          <article class="dish-card" data-cat="mains"><div><div class="dish-top"><span class="dish-cat">mains</span><span class="dish-price">৳ 920</span></div><h3>Chargrilled Peri-Peri Salmon</h3><p>Served with herb mash and roasted asparagus.</p></div></article>
+          <article class="dish-card" data-cat="desserts"><div><div class="dish-top"><span class="dish-cat">desserts</span><span class="dish-price">৳ 340</span></div><h3>Saffron Rose Cheesecake</h3><p>Velvety baked cheesecake infused with cardamom.</p></div></article>
+          <article class="dish-card" data-cat="drinks"><div><div class="dish-top"><span class="dish-cat">drinks</span><span class="dish-price">৳ 180</span></div><h3>Mint Calamansi Cooler</h3><p>Sparkling citrus refresher with crushed garden mint.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="bistro-sec">
+      <div class="bistro-wrap">
+        <h2>Culinary Image Gallery</h2>
+        <div class="gallery-grid">
+          <div class="gal-item gal-1" data-title="Wood-Fired Kacchi Table" data-desc="Signature slow-cooked feast prepared fresh for dinner service."><span>Click to inspect</span><h3>Wood-Fired Kacchi Table</h3></div>
+          <div class="gal-item gal-2" data-title="Artisan Dessert Counter" data-desc="Daily small-batch saffron cheesecakes and caramelized tarts."><span>Click to inspect</span><h3>Artisan Dessert Counter</h3></div>
+          <div class="gal-item gal-3" data-title="Garden Herb Mocktails" data-desc="Zero-proof botanical coolers crafted with local citrus."><span>Click to inspect</span><h3>Garden Herb Mocktails</h3></div>
+          <div class="gal-item gal-4" data-title="Evening Dining Lounge" data-desc="Warm ambient seating designed for family & campus gatherings."><span>Click to inspect</span><h3>Evening Dining Lounge</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" class="bistro-sec alt-band">
+      <div class="bistro-wrap reserve-box">
+        <div>
+          <h2>Reserve Your Table</h2>
+          <p>Demo reservation form — this preview does not send or store bookings.</p>
+        </div>
+        <form id="reserveForm" class="reserve-form">
+          <input type="text" id="guestName" placeholder="Full Name" required />
+          <input type="number" id="guestCount" min="1" max="20" value="2" required />
+          <input type="datetime-local" id="guestTime" required />
+          <button type="submit" class="btn-primary">Confirm Reservation</button>
+          <p id="reserveMsg" class="reserve-msg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bistro-footer">
+    <div class="bistro-wrap footer-grid">
+      <div><h3>Nayon Bistro</h3><p>Open Daily: 11:00 AM — 11:00 PM</p></div>
+      <div><p>&copy; 2026 Nayon Bistro • WordPress Theme by Imtiaj Uddin Nayon (DIU MCT)</p></div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="bistroLightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close gallery">&times;</button>
+    <div class="lb-box"><div id="lbTitle" class="lb-title"></div><div id="lbDesc" class="lb-desc"></div></div>
+  </div>
+  <script src="nayon-bistro/assets/js/bistro.js"></script>
+</body>
+</html>
